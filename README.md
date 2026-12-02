@@ -65,6 +65,7 @@ An asynchronous REST API demonstrating relational database persistence.
 Datheon_Python_-_FastAPI_Backend_Development_Internship/
 │
 ├── README.md
+├── .gitignore
 ├── task1_BookStore_REST_API/
 ├── task2_Authentication_RBAC/
 └── task3_Database_Persistence/
