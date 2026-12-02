@@ -1,6 +1,7 @@
 
 import pytest
 import pytest_asyncio
+from contextlib import asynccontextmanager
 from fastapi.testclient import TestClient
 from sqlalchemy.ext.asyncio import create_async_engine, AsyncSession
 from sqlalchemy.orm import sessionmaker
@@ -8,6 +9,13 @@ from sqlalchemy.pool import StaticPool
 
 from main import app
 from database import Base, get_db
+
+
+@asynccontextmanager
+async def test_lifespan(app):
+    yield
+
+app.router.lifespan_context = test_lifespan
 
 
 # Create a separate in-memory database for testing

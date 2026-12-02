@@ -38,6 +38,13 @@ A secure REST API built using FastAPI that provides user registration, login, JW
 python -m pip install -r requirements.txt
 ```
 
+## Create an Admin Account
+
+Run the following command from the Task 2 folder:
+
+```bash
+python create_admin.py
+
 ## Run the Application
 
 ```bash

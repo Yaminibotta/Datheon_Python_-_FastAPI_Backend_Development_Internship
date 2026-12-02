@@ -85,3 +85,16 @@ http://127.0.0.1:8000/docs
 ### Swagger UI Screenshot
 
 ![Datheon BookStore API Swagger Documentation](swagger_api.png)
+
+**Test Results:** All 9 automated tests passed successfully.
+
+**Test coverage includes:**
+- Welcome endpoint
+- Adding a book
+- Retrieving all books
+- Searching for a book by ID
+- Updating book details
+- Deleting a book
+- Verifying a deleted book returns 404
+- Preventing duplicate book IDs
+- Rejecting invalid book prices

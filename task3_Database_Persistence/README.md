@@ -52,3 +52,9 @@ python -m pytest -v
 
 ## Internship
 Datheon Python + FastAPI Backend Development Internship – Task 3.
+
+## Author
+
+**Botta Yamini**
+
+Python + FastAPI Backend Development Intern

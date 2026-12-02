@@ -1,9 +1,11 @@
 # Datheon Python + FastAPI Backend Development Internship
 
 ## Internship Overview
+
 This repository contains three completed projects developed as part of the Datheon Python + FastAPI Backend Development Internship.
 
 ## Technologies Used
+
 - Python
 - FastAPI
 - REST API
@@ -19,6 +21,7 @@ This repository contains three completed projects developed as part of the Dathe
 ## Completed Tasks
 
 ### Task 1: BookStore REST API
+
 A REST API for managing books with complete CRUD operations.
 
 **Features:**
@@ -33,6 +36,7 @@ A REST API for managing books with complete CRUD operations.
 [View Task 1](./task1_BookStore_REST_API/README.md)
 
 ### Task 2: Authentication & Role-Based Access Control
+
 A secure authentication API with JWT-based authorization.
 
 **Features:**
@@ -47,6 +51,7 @@ A secure authentication API with JWT-based authorization.
 [View Task 2](./task2_Authentication_RBAC/README.md)
 
 ### Task 3: Database Persistence with SQLAlchemy & SQLite
+
 An asynchronous REST API demonstrating relational database persistence.
 
 **Features:**
@@ -75,13 +80,15 @@ Datheon_Python_-_FastAPI_Backend_Development_Internship/
 
 | Task | Tests Passed |
 |---|---:|
-| Task 1    | 9 |
-| Task 2    | 7 |
-| Task 3    | 8 |
+| Task 1 | 9 |
+| Task 2 | 7 |
+| Task 3 | 8 |
 | **Total** | **24** |
+
 The test summary adds up correctly: 9 + 7 + 8 = 24 tests passed.
 
 ## Internship
+
 **Organization:** Datheon – AI Systems & Automation Studio
 
 **Program:** Python + FastAPI Backend Development Internship
@@ -89,5 +96,7 @@ The test summary adds up correctly: 9 + 7 + 8 = 24 tests passed.
 **Submission:** Three completed projects.
 
 ## Author
+
 **Botta Yamini**
+
 Python + FastAPI Backend Development Intern

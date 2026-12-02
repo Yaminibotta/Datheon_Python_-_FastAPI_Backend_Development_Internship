@@ -164,8 +164,8 @@ def get_book(
     }
 )
 def update_book(
+    updated_book: BookSchema,
     book_id: int = Path(gt=0, description="Book ID must be positive"),
-    updated_book: BookSchema = ...,
     db: Session = Depends(get_db)
 ):
 
