@@ -62,7 +62,7 @@ An asynchronous REST API demonstrating relational database persistence.
 ## Repository Structure
 
 ```text
-Datheon_Python_+_FastAPI_Backend_Development_Internship/
+Datheon_Python_-_FastAPI_Backend_Development_Internship/
 │
 ├── README.md
 ├── task1_BookStore_REST_API/
@@ -74,10 +74,11 @@ Datheon_Python_+_FastAPI_Backend_Development_Internship/
 
 | Task | Tests Passed |
 |---|---:|
-| Task 1 | 9 |
-| Task 2 | 7 |
-| Task 3 | 8 |
+| Task 1    | 9 |
+| Task 2    | 7 |
+| Task 3    | 8 |
 | **Total** | **24** |
+The test summary adds up correctly: 9 + 7 + 8 = 24 tests passed.
 
 ## Internship
 **Organization:** Datheon – AI Systems & Automation Studio
@@ -87,4 +88,5 @@ Datheon_Python_+_FastAPI_Backend_Development_Internship/
 **Submission:** Three completed projects.
 
 ## Author
-Python and FastAPI Internship Trainee
+**Botta Yamini**
+Python + FastAPI Backend Development Intern
