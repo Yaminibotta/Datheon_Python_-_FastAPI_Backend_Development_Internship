@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+aiosqlite
+greenlet
+pydantic
+email-validator
+pytest
+httpx
+pytest-asyncio
